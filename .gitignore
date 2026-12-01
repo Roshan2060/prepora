@@ -1,0 +1,71 @@
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ==========================================
+# Django
+# ==========================================
+*.sqlite3
+*.sqlite3-journal
+*.log
+backend/media/
+backend/staticfiles/
+
+# ==========================================
+# RAG and FAISS
+# ==========================================
+backend/faiss_indexes/
+*.faiss
+*.index
+embeddings/
+model_cache/
+.cache/
+
+# ==========================================
+# Frontend
+# ==========================================
+node_modules/
+dist/
+build/
+.vite/
+*.local
+npm-debug.log*
+
+# ==========================================
+# Testing
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# IDE and Editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
